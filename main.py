@@ -1,6 +1,6 @@
 """Entry for make.fun: The Cold-Email Subject Line Formula."""
 
-ENTRY = "Formula: {Name}: how {peer} cut {metric} {%} in {time}\nExample: Maya: how Linear cut onboarding tickets 31% in 6 weeks"
+ENTRY = "Formula: {Name}: how {peer} cut {metric} {%} in {time}, no {pain}\nExample: Maya: how Linear cut onboarding tickets 31% in 6 weeks, no new hires"
 CAP = 280
 MAX_WORDS = 39
 
