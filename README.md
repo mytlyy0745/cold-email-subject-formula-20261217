@@ -6,10 +6,10 @@
 
 Entry for the make.fun competition `u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68`.
 
-> Formula: {Name}, {peer company} cut {pain metric} by {%} in {timeframe} — want the playbook?
-> Example: Maya, Figma cut onboarding tickets by 31% in 6 weeks — want the playbook?
+> Formula: {Name}: how {peer} cut {metric} {%} in {time}
+> Example: Maya: how Linear cut onboarding tickets 31% in 6 weeks
 
-176 characters including the trailing newline (cap 280); 30 words.
+119 characters including the trailing newline (cap 280); 20 words.
 
 ## How to run
 
